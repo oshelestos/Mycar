@@ -1,7 +1,7 @@
 "short Step5RadarCameraDropoutTrackingTransient analysis description"
 analysis Step5RadarCameraDropoutTrackingTransient
   extends VehicleSystemsComponents.Vehicle.Perception.LeadCarTransient()
-  model = MyCar.Step5RadarCameraDropoutTracking()
+  model = mycar.Step5RadarCameraDropoutTracking()
 relations
 metadata {
   "Dyad": {

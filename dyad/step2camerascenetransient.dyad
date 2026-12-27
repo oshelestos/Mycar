@@ -1,7 +1,7 @@
 "short Step2CameraSceneTransient analysis description"
 analysis Step2CameraSceneTransient
   extends VehicleSystemsComponents.Vehicle.Perception.LeadCarTransient()
-  model = MyCar.Step2CameraScene()
+  model = mycar.Step2CameraScene()
 relations
 metadata {
   "Dyad": {

@@ -1,7 +1,7 @@
 "short Step3RadarCameraTrackingTransient analysis description"
 analysis Step3RadarCameraTrackingTransient
   extends VehicleSystemsComponents.Vehicle.Perception.LeadCarTransient()
-  model = MyCar.Step3RadarCameraTracking()
+  model = mycar.Step3RadarCameraTracking()
 relations
 metadata {
   "Dyad": {

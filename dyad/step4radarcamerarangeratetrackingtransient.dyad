@@ -1,7 +1,7 @@
 "short Step4RadarCameraRangeRateTrackingTransient analysis description"
 analysis Step4RadarCameraRangeRateTrackingTransient
   extends VehicleSystemsComponents.Vehicle.Perception.LeadCarTransient()
-  model = MyCar.Step4RadarCameraRangeRateTracking()
+  model = mycar.Step4RadarCameraRangeRateTracking()
 relations
 metadata {
   "Dyad": {
