@@ -1,0 +1,85 @@
+component StarterAEBRun
+  extends VehicleSystemsComponents.HandsOn08.AEBScene()
+  extends VehicleSystemsComponents.HandsOn08.ACCSpeedParameters()
+  acc = StarterACC() {^acc}
+  variable normal_request::Dyad.Acceleration
+  aeb = StarterAEB() {^aeb}
+relations
+  connect(sensor.gap, acc.gap) {^id3}
+  connect(sensor.gap_rate, acc.gap_rate) {^id4}
+  connect(ego.out_vx, acc.v) {^id5}
+  acc.v_set = v_set
+  normal_request = ifelse(cruise_only, max(a_min, min(a_max, k_speed * (v_set - ego.out_vx))), acc.a_req)
+  connect(sensor.gap, aeb.gap) {^id6}
+  connect(sensor.gap_rate, aeb.gap_rate) {^id7}
+  connect(ego.out_vx, aeb.v) {^id8}
+  pedals.emergency = ifelse(aeb.a_req < 0.0 and aeb.a_req < normal_request, 1.0, 0.0)
+  pedals.a_req = ifelse(aeb.a_req < 0.0, min(aeb.a_req, normal_request), normal_request)
+metadata {
+  "Dyad": {
+    "icons": {"default": "dyad://VehicleSystemsComponents/HandsOn08/StarterAEBRun.svg"},
+    "labels": [{"label": "$(instance)", "x": 500, "y": 1120, "rot": 0}]
+  },
+  "_links": {
+    "acc": {
+      "Dyad": {"placement": {"diagram": {"x1": 407, "y1": 161, "x2": 607, "y2": 361}}}
+    },
+    "aeb": {
+      "Dyad": {"placement": {"diagram": {"x1": 407, "y1": 400, "x2": 557, "y2": 550}}}
+    },
+    "id3": {
+      "Dyad": {
+        "edges": [{"S": 1, "M": [{"x": 377, "y": 213}, {"x": 377, "y": 201}], "E": 2}],
+        "renderStyle": "standard"
+      }
+    },
+    "id4": {"Dyad": {"edges": [{"S": 1, "M": [], "E": 2}], "renderStyle": "standard"}},
+    "id5": {
+      "Dyad": {
+        "edges": [
+          {
+            "S": 1,
+            "M": [
+              {"x": 980, "y": 448},
+              {"x": 980, "y": 610},
+              {"x": 392, "y": 610},
+              {"x": 392, "y": 281}
+            ],
+            "E": 2
+          }
+        ],
+        "renderStyle": "standard"
+      }
+    },
+    "id6": {
+      "Dyad": {
+        "edges": [{"S": 1, "M": [{"x": 382, "y": 213}, {"x": 382, "y": 437.5}], "E": 2}],
+        "renderStyle": "standard"
+      }
+    },
+    "id7": {
+      "Dyad": {
+        "edges": [{"S": 1, "M": [{"x": 367, "y": 241}, {"x": 367, "y": 475}], "E": 2}],
+        "renderStyle": "standard"
+      }
+    },
+    "id8": {
+      "Dyad": {
+        "edges": [
+          {
+            "S": 1,
+            "M": [
+              {"x": 980, "y": 448},
+              {"x": 980, "y": 610},
+              {"x": 392, "y": 610},
+              {"x": 392, "y": 512.5}
+            ],
+            "E": 2
+          }
+        ],
+        "renderStyle": "standard"
+      }
+    }
+  }
+}
+end
