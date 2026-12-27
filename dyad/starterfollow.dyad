@@ -1,0 +1,46 @@
+component StarterFollow
+  extends VehicleSystemsComponents.HandsOn08.ACCScene()
+  acc = StarterACC() {^acc}
+relations
+  connect(sensor.gap, acc.gap) {^id2}
+  connect(sensor.gap_rate, acc.gap_rate) {^id3}
+  connect(ego.out_vx, acc.v) {^id4}
+  acc.v_set = v_set
+  connect(acc.a_req, pedals.a_req) {^id5}
+metadata {
+  "Dyad": {
+    "icons": {"default": "dyad://VehicleSystemsComponents/HandsOn08/StarterFollow.svg"},
+    "labels": [{"label": "$(instance)", "x": 500, "y": 1120, "rot": 0}]
+  },
+  "_links": {
+    "acc": {
+      "Dyad": {"placement": {"diagram": {"x1": 407, "y1": 161, "x2": 607, "y2": 361}}}
+    },
+    "id2": {
+      "Dyad": {
+        "edges": [{"S": 1, "M": [{"x": 377, "y": 213}, {"x": 377, "y": 201}], "E": 2}],
+        "renderStyle": "standard"
+      }
+    },
+    "id3": {"Dyad": {"edges": [{"S": 1, "M": [], "E": 2}], "renderStyle": "standard"}},
+    "id4": {
+      "Dyad": {
+        "edges": [
+          {
+            "S": 1,
+            "M": [
+              {"x": 980, "y": 448},
+              {"x": 980, "y": 610},
+              {"x": 392, "y": 610},
+              {"x": 392, "y": 281}
+            ],
+            "E": 2
+          }
+        ],
+        "renderStyle": "standard"
+      }
+    },
+    "id5": {"Dyad": {"edges": [{"S": 1, "M": [], "E": 2}], "renderStyle": "standard"}}
+  }
+}
+end
