@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    SampleHold(; name, tau, y0, __overrides)
 
+
 Sample-and-hold: while `sample` is true the output tracks the input with time constant `tau`,
 otherwise it holds its last value. With a sampling window much longer than `tau` the output is
 the input at the end of the window, held until the next window: a zero-order hold in continuous

@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    LineSpeedCommand(; name, P_peak, N_locked, __overrides)
 
+
 Pedal-based best-BSFC speed command with a minimum locked engine speed.
 The requested power is pedal times peak power; OperatingLine clamps table extrapolation.
 

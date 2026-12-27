@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    BrakeSplit(; name, input, gain, front_fraction, __overrides)
 
+
 Allocate braking to four positive per-wheel torque magnitudes.
 
 Magnitude uses max(u, 0) * gain as total wheel torque. SignedDriver and

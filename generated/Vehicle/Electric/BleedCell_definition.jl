@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    BleedCell(; name, Q_nom, SoC0, R_bleed, __overrides)
 
+
 Single Leaf-sized Thevenin cell with a switched resistive shunt. Enable is 0/1;
 fractional inputs represent duty-averaged conductance, not a constant-current sink.
 The cell's SoC and polarization states supply the charge-storage dynamics. Switching

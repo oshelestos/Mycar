@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    PackThermal(; name, mass, cp, G_air, G_coolant, T_ambient, T_coolant, T0, __overrides)
 
+
 One-temperature ZE1 pack, 250 kJ/K (303 kg times approximately 825 J/(kg K)).
 Effective capacity uses the Steinhardt 2022 pouch-cell median and partial case
 coupling; passive air conductance follows INL cooling (about seven hours).

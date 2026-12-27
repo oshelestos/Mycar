@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    PassiveBalancer(; name, delta_on, delta_off, V_active, latch_time, measurement_time, voltage_width, __overrides)
 
+
 One channel of a minimum-referenced passive balancer; instantiate once per cell.
 Only enabled near top of charge. A smooth regenerative latch retains its fraction
 inside the voltage deadband. Its output is a duty-averaged shunt command; finite

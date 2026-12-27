@@ -151,6 +151,7 @@ export CoupledHybridWLTCTransient__System
   var"specialization"::SpecializationLevel.Type = SpecializationLevel.Despecialize()
   var"verbose"::DEVerbosity.Type = DEVerbosity.Standard()
   var"log_file"::String = ""
+  # 
   # P0 crank-coupled hybrid WLTC with a drive-side crank torque limit including belt efficiency.
   # EnergyManager shares this conservative limit between drive and regeneration.
   var"model"::Union{Nothing, System} = VehicleSystemsComponents.Lecture5.CoupledHybridWLTC(; name=:CoupledHybridWLTC)

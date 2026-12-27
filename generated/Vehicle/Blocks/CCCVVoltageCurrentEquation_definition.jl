@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    CCCVVoltageCurrentEquation(; name, I_cc, V_max, R_reg, __overrides)
 
+
 y = min(I_cc, max(0.0, (V_max - u1) / R_reg))
 
 CC-CV current ceiling [A] from terminal voltage u1 [V].

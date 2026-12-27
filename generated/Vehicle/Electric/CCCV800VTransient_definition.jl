@@ -151,6 +151,7 @@ export CCCV800VTransient__System
   var"specialization"::SpecializationLevel.Type = SpecializationLevel.Despecialize()
   var"verbose"::DEVerbosity.Type = DEVerbosity.Standard()
   var"log_file"::String = ""
+  # 
   # 800 V-class, 200 kW exercise [CCCV-BENCH] (assumed): 192 series cells,
   # R0 = 0.2 ohm and R1 = 0; 250 A gives 0.2604 V/cell IR rise and a
   # 3.9396 V/cell OCV at the CC/CV switch (derived).

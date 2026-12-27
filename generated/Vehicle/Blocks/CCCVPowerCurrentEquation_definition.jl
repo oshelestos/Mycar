@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    CCCVPowerCurrentEquation(; name, I_cc, __overrides)
 
+
 y = min(I_cc, max(0.0, u2) / max(u1, 1.0))
 
 Terminal-power current ceiling [A], using voltage u1 [V] and power u2 [W].

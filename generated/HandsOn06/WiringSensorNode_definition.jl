@@ -20,8 +20,9 @@ Dual-mode motion sender: local steering/yaw wires can be replaced by messages.
 
 ## Connectors
 
- * `measurements` - The receiving end of `CarBus`: the same signals, as inputs. A control unit or an unpack block
-(`BusMotion`, `BusSlip`, `BusSlipAngle`, `BusWheelSpeed`) listens on one of these. ([`CarBusIn`](@ref))
+ * `measurements` - 
+The receiving end of `CarBus`: the same signals, as inputs. A control unit or an unpack block
+(`BusMotion`, `BusSlip`, `BusSlipAngle`, `BusWheelSpeed`) listens on one of these. ([`CarBusIn`](@ref))
  * `bus` - ([`CanNet`](@ref))
  * `steering` - This connector represents a real signal as an output from a component ([`RealOutput`](@ref))
  * `yaw` - This connector represents a real signal as an output from a component ([`RealOutput`](@ref))

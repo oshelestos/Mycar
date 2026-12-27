@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    PlanarBEVCanBusBrake(; name, ideal, chassis_period, speed_period, steering_period, yaw_period, abs_period, wheel_period, pedal_period, friction_period, torque_period, dashboard_period, esp_on, abs_on, mu, T_actuator, m, radius, T_full, tau_max, P_charge, v_fade, P_aux, ratio, dv_wheel, v0, __overrides)
 
+
 Planar battery-electric car with causal driver inputs and first-order actuator response.
 Regen withdraws while the ECU acts on either front brake, returning the demand to friction
 under ABS control.

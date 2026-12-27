@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    CCCVCharger(; name, use_power_limit, I_cc, V_max, I_cut, R_reg, __overrides)
 
+
 Constant current (CC) supplies I_cc until the battery nears V_max; constant voltage
 (CV) then tapers the current, keeping the voltage below V_max by at most I_cc*R_reg
 (1.43 mV at 143 A, 2.5 mV at 250 A with the assumed R_reg = 10 microohm).

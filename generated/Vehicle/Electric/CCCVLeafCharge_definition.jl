@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    CCCVLeafCharge(; name, R1, __overrides)
 
+
 Leaf 50 kW nominal CC-CV bench from 10 % SoC [CCCV-BENCH] (assumed).
 With R1 = 0, CC ends at OCV 4.051 V/cell; the default R1 lowers this to
 3.926 V/cell because steady polarization adds I_cc*R1 to the terminal voltage.

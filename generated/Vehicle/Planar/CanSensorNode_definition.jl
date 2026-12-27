@@ -19,8 +19,9 @@
 ## Connectors
 
  * `bus` - ([`CanNet`](@ref))
- * `measurements` - The receiving end of `CarBus`: the same signals, as inputs. A control unit or an unpack block
-(`BusMotion`, `BusSlip`, `BusSlipAngle`, `BusWheelSpeed`) listens on one of these. ([`CarBusIn`](@ref))
+ * `measurements` - 
+The receiving end of `CarBus`: the same signals, as inputs. A control unit or an unpack block
+(`BusMotion`, `BusSlip`, `BusSlipAngle`, `BusWheelSpeed`) listens on one of these. ([`CarBusIn`](@ref))
 """
 @component function CanSensorNode(; name = nothing, var"ideal"=false, var"steering_period"=0.01, var"yaw_period"=0.01, var"dashboard_period"=0.1, __overrides = Dict{String, Any}())
   isnothing(name) && throw(ArgumentError("""

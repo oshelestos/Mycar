@@ -1,9 +1,7 @@
 name = "VehicleSystemsComponents"
 uuid = "51e0f197-a681-4fed-b1ae-12a69f787746"
 version = "0.1.0"
-authors = [
-  " <>"
-]
+authors = [" <>"]
 
 [deps]
 BlockComponents = "1ef5d832-be8e-447f-9f2c-8b5d17d15fd3"
@@ -34,26 +32,29 @@ CANBus = "bffc1db9-6142-4b2c-b5cf-b017e7edc3de"
 GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
 SimpleDirectMediaLayer = "98e33af6-2ee5-5afd-9e75-cbc738b767c4"
 
+[sources]
+OpenCRG = {rev = "e1278cfe1be27026de0c90a959f53adc71740a40", subdir = "lib/OpenCRG", url = "https://github.com/asinghvi17/CarComponents"}
+
 [extensions]
 VehicleSystemsComponentsCANBusExt = "CANBus"
 VehicleSystemsComponentsGLMakieExt = "GLMakie"
 VehicleSystemsComponentsPadExt = ["GLMakie", "SimpleDirectMediaLayer"]
 
 [compat]
-GLMakie = "0.13"
-SimpleDirectMediaLayer = "0.5"
 BlockComponents = "=5.0.0"
 DataInterpolationsND = "0.1.10"
 DiscreteComponents = "0.6.0"
 DyadData = "2.0.1"
 ElectricalComponents = "=3.0.0"
 ForwardDiff = "1.4"
+GLMakie = "0.13"
 HydraulicComponents = "=3.0.0"
 JSON = "0.21, 1"
 Markdown = "1"
 MultibodyComponents = "=0.3.0"
 OpenCRG = "0.1.0"
 RotationalComponents = "=3.0.0"
+SimpleDirectMediaLayer = "0.5"
 TOML = "1"
 ThermalComponents = "=3.0.0"
 TranslationalComponents = "=3.0.0"
@@ -72,14 +73,4 @@ Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [targets]
-test = [
-  "DyadEcosystemDependencies",
-  "CSV",
-  "DataFrames",
-  "DataInterpolationsND",
-  "Plots",
-  "Random",
-  "Statistics",
-  "SHA",
-  "Test"
-]
+test = ["DyadEcosystemDependencies", "CSV", "DataFrames", "DataInterpolationsND", "Plots", "Random", "Statistics", "SHA", "Test"]

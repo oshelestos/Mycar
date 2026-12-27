@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    Step3HybridWLTC(; name, m, radius, k, Ti, tau_max, tau_brake, dv_wheel, engage_rpm, engage_width_rpm, lock_rpm, lock_width_rpm, __overrides)
 
+
 Hands-on 05 step 3 starter: the hybrid fixture with the energy manager reading its measurements but
 commanding nothing yet, start/stop off and the torque-to-pedal map feedback prewired.
 Placing HybridLineSpeedCommand as `speed_command`, wiring the manager's commands and

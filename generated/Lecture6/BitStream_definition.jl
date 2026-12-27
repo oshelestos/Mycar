@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    BitStream(; name, bits, bit_time, __overrides)
 
+
 Eight data bits sent one after the other as levels of +1 and -1, each lasting `bit_time`. After
 the eighth bit the output is 0.
 

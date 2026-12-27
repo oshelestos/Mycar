@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    SlipWheelJoint(; name, r, N, vAdhesion_min, vSlide_min, sAdhesion, sSlide, mu_A, mu_S, v_small, radius, __overrides)
 
+
 Slip-based planar wheel joint: a wheel rolling on the x,y-plane whose contact patch has
 slip-dependent friction, with the driving direction at phi = 0 given by `r`.
 

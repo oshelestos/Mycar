@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    BalancingString(; name, capacity_scale, SoC0, I_string, balancing, __overrides)
 
+
 Four-cell series bench. I_string is discharge-positive; the test harness sequences
 CC, a timed low-current top-up, and discharge without replacing the cell states.
 The low-current stage is a CV stand-in, not the production charger.

@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    AbsControlHold(; name, latch_time, __overrides)
 
+
 Lecture 6 ABS control state, held across pressure cycles until brake release or standstill.
 Event-free continuous set/reset latch following Vehicle.Engine.HysteresisLatch.
 

@@ -151,6 +151,7 @@ export BalancingStringTransient__System
   var"specialization"::SpecializationLevel.Type = SpecializationLevel.Despecialize()
   var"verbose"::DEVerbosity.Type = DEVerbosity.Standard()
   var"log_file"::String = ""
+  # 
   # Four-cell series bench. I_string is discharge-positive; the test harness sequences
   # CC, a timed low-current top-up, and discharge without replacing the cell states.
   # The low-current stage is a CV stand-in, not the production charger.
