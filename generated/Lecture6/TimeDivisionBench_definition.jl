@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    TimeDivisionBench(; name, f_frame, f_rx, __overrides)
 
+
 Time-division multiplexing: two slow sensor signals take turns on one wire.
 
 A commutator switch driven by the transmitter clock puts the vehicle-speed message on the wire in

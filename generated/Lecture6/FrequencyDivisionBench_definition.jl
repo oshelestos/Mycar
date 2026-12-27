@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    FrequencyDivisionBench(; name, f_speed, f_engine, f_cut, __overrides)
 
+
 Frequency-division multiplexing: two slow sensor signals share one wire, each on its own carrier.
 
 The vehicle-speed message multiplies a `f_speed` carrier and the engine-speed message a

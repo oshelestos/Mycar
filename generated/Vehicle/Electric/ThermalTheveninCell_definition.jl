@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    ThermalTheveninCell(; name, Ea, ocv_data, Ns, R0, R1, tau1, Q_nom, SoC0, Rg, Tref, R1floor, __overrides)
 
+
 TheveninCell with resistor heat delivered to a thermal port (positive flow enters
 an element). RC stored energy is not heat; only v1^2/R1 is dissipated.
 Electrical defaults retain TheveninCell's Nissan/INL and ORNL-LEAF-ECM fit,

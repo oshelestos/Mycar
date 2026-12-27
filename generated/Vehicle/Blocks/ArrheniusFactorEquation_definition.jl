@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    ArrheniusFactorEquation(; name, Ea, Rg, Tref, __overrides)
 
+
 y = exp(Ea / Rg * (1 / u1 - 1 / Tref)).
 Resistance multiplier relative to Tref; u1 is absolute temperature [K].
 

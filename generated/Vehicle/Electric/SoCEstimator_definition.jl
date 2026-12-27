@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    SoCEstimator(; name, dt, ocv_axis, soc_data, I_offset, t_rest, I_rest, Q_nom, Ns, SoC0, __overrides)
 
+
 Coulomb counter with a biased current sensor and equilibrium-voltage correction.
 I is discharge-positive current before the modeled sensor bias; I_measured = I + I_offset.
 Use I_offset = 0 when supplying an already biased measurement. After uninterrupted sampled

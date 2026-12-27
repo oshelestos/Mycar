@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    BrakeWheelEstimator(; name, dt, radius, __overrides)
 
+
 Wheel-speed-only sampled brake estimator with independent wheel references.
 Zero initial references adopt measured rolling speed on the first tick; vx is the
 maximum held reference speed, while each slip uses its own wheel reference.

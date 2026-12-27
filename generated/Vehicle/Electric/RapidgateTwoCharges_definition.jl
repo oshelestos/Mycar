@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    RapidgateTwoCharges(; name, Ea, cycling, G_air, T0, P_full, I_cc, P_drive, __overrides)
 
+
 10–80 % charge, 20 kW terminal-power drive to 10 %, second 10–80 % charge.
 Absolute coulomb throughput selects the three legs without events or a latch;
 0.7 SoC per leg [THERMAL-BENCH] (assumed). Polarization and temperature remain

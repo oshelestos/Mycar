@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    ThermalDerating(; name, P_full, T_start, T_stop, __overrides)
 
+
 Temperature-only power ceiling. The linear interpolation is assumed, not a
 reconstruction of Nissan's BMS. Temperatures are in kelvin.
 

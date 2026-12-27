@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    TheveninCell(; name, ocv_data, Ns, R0, R1, tau1, Q_nom, SoC0, __overrides)
 
+
 One-RC Thevenin battery with coulomb-counted SoC and a clamped, linear OCV lookup.
 The interface and discharge-positive current convention match `Battery`: i = n.i,
 v = p.v - n.v. SoC itself is not clamped; only the lookup is limited to [0, 1].

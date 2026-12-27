@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    ThermalCharge(; name, Ea, cycling, G_air, T0, P_full, I_cc, P_drive, __overrides)
 
+
 Leaf electrothermal charge bench. Resistance follows pack temperature; OCV does not.
 Heat excludes reversible/entropic heat and charger losses. INL's 2012 24 kWh
 near-empty-to-full charges are a separate comparison from ZE1 10–80 % charges.

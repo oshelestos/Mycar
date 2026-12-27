@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    OutputHybridAxleRouter(; name, rear, __overrides)
 
+
 Ideal P3/P4 shaft selector with a fixed connector topology. The selected axle
 shares the machine angle and balances its torque. In P4 the front is torque-free.
 No speed or angle constraint couples the front and rear axles.

@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    TerminalPowerCurrentEquation(; name, P, __overrides)
 
+
 y = P / max(u1, 1.0).
 Convert terminal power to current with the original one-volt denominator floor.
 

@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    CCCV800V(; name, __overrides)
 
+
 800 V-class, 200 kW exercise [CCCV-BENCH] (assumed): 192 series cells,
 R0 = 0.2 ohm and R1 = 0; 250 A gives 0.2604 V/cell IR rise and a
 3.9396 V/cell OCV at the CC/CV switch (derived).

@@ -151,6 +151,7 @@ export ThermalACvsDCTransient__System
   var"specialization"::SpecializationLevel.Type = SpecializationLevel.Despecialize()
   var"verbose"::DEVerbosity.Type = DEVerbosity.Standard()
   var"log_file"::String = ""
+  # 
   # Independent charges from 10 % SoC and 25 C. Compare at each pack's 80 % crossing,
   # not at the same elapsed time. Adiabatic variants retain the same temperature-based
   # power ceiling; G_air = 0 removes cooling only. AC rating is terminal power, with

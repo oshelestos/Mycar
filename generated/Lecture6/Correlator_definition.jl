@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    Correlator(; name, bit_time, window, tau, __overrides)
 
+
 Code-division receiver: multiplies the wire by its own spreading code and averages the product
 over each bit (integrate-and-dump).
 

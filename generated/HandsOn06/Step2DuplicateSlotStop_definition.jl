@@ -205,9 +205,6 @@
   # Subcomponent wheel_speeds of type VehicleSystemsComponents.Vehicle.Planar.BusWheelSpeed
   wheel_speeds_overrides = __pop_subcomponent_overrides!(__overrides, "wheel_speeds")
   push!(__systems, @named wheel_speeds = VehicleSystemsComponents.Vehicle.Planar.BusWheelSpeed(; __overrides = wheel_speeds_overrides))
-  # Subcomponent duplicate of type VehicleSystemsComponents.Vehicle.Planar.CanTxReal
-  duplicate_overrides = __pop_subcomponent_overrides!(__overrides, "duplicate")
-  push!(__systems, @named duplicate = VehicleSystemsComponents.Vehicle.Planar.CanTxReal(; slot=6, id=273, ideal=true, scale=0.1, raw_min=Float64(-32768), raw_max=Float64(32767), __overrides = duplicate_overrides))
 
   ### Check there are no unmatched overrides
   isempty(__overrides) || throw(ArgumentError("overrides: [$(join(keys(__overrides), ", "))] don't match names found in model. These names may exist in the model but could have been conditionally excluded. Override keys are dotted paths as written in Dyad source (e.g. inner.rate)."))
@@ -265,8 +262,6 @@
   push!(__eqs, connect(ecu.tau_rr, car.tau_rr))
   push!(__eqs, connect(flat.y, roadload.grade))
   push!(__eqs, connect(car.chassis, roadload.chassis))
-  push!(__eqs, connect(ecu.regen, duplicate.u))
-  push!(__eqs, connect(duplicate.bus, ecu.bus))
 
   # Return completely constructed System
   return System(__eqs, ModelingToolkit.t_nounits, __vars, __params; systems=__systems, initial_conditions=__initial_conditions, guesses=__guesses, name, initialization_eqs=__initialization_eqs, bindings=__bindings, assertions=__assertions)

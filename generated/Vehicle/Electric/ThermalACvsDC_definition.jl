@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    ThermalACvsDC(; name, G_air, __overrides)
 
+
 Independent charges from 10 % SoC and 25 C. Compare at each pack's 80 % crossing,
 not at the same elapsed time. Adiabatic variants retain the same temperature-based
 power ceiling; G_air = 0 removes cooling only. AC rating is terminal power, with

@@ -7,6 +7,7 @@
 @doc Markdown.doc"""
    TestTheveninCell(; name, ocv_data, I_load, R1, SoC0, Ns, __overrides)
 
+
 ORNL pulse-5 bench: rest for 10 s, discharge at 30 A for 30 s, then rest.
 R0 gives 48 mV immediately; polarization adds 27.7 mV after 30 s and relaxes
 with tau1 = 25.7 s. OCV also drifts with the coulomb-counted SoC.
