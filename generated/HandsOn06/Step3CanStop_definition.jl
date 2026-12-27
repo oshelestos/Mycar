@@ -16,7 +16,7 @@
 | `transmit_regen`         |                          | --  |   true |
 | `receive_regen`         |                          | --  |   true |
 | `ideal`         |                          | --  |   false |
-| `chassis_period`         |                          | --  |   0.01 |
+| `chassis_period`         |                          | --  |   0.04 |
 | `regen_period`         |                          | --  |   chassis_period |
 | `dashboard_period`         |                          | --  |   0.1 |
 | `T_actuator`         |                          | s  |   0.05 |
@@ -34,7 +34,7 @@
 | `v0`         |                          | m/s  |   22.22222222222222 |
 | `dv_wheel`         |                          | m/s  |   0.01 |
 """
-@component function Step3CanStop(; name = nothing, var"networked"=true, var"transmit_regen"=true, var"receive_regen"=true, var"ideal"=false, var"chassis_period"=0.01, var"dashboard_period"=0.1, var"T_actuator"=0.05, var"esp_on"=Float64(1), var"abs_on"=Float64(1), var"mu"=Float64(1), var"m"=Float64(1500), var"radius"=0.31, var"T_full"=Float64(2500), var"tau_max"=Float64(320), var"ratio"=8.193, var"P_charge"=Float64(80500.0), var"v_fade"=Float64(10), var"P_aux"=Float64(300), var"v0"=22.22222222222222, var"dv_wheel"=0.01, var"drive_networked"=nothing, var"regen_period"=nothing, __overrides = Dict{String, Any}())
+@component function Step3CanStop(; name = nothing, var"networked"=true, var"transmit_regen"=true, var"receive_regen"=true, var"ideal"=false, var"chassis_period"=0.04, var"dashboard_period"=0.1, var"T_actuator"=0.05, var"esp_on"=Float64(1), var"abs_on"=Float64(1), var"mu"=Float64(1), var"m"=Float64(1500), var"radius"=0.31, var"T_full"=Float64(2500), var"tau_max"=Float64(320), var"ratio"=8.193, var"P_charge"=Float64(80500.0), var"v_fade"=Float64(10), var"P_aux"=Float64(300), var"v0"=22.22222222222222, var"dv_wheel"=0.01, var"drive_networked"=nothing, var"regen_period"=nothing, __overrides = Dict{String, Any}())
   isnothing(name) && throw(ArgumentError("""
     The `name` keyword must be provided. Please consider using the `@named` macro,
     like so:
